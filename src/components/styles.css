@@ -1,0 +1,19 @@
+.product-card {
+  display: flex;
+  flex-wrap: wrap;
+  width: 200px;
+  border: 1px solid black;
+  align-items: center;
+  cursor: pointer;
+  padding: 10px;
+  margin: 5px;
+}
+
+.product-card:hover {
+    background-color: #ccc;
+}
+
+.product-img {
+  width: 200px;
+  height: 200px;
+}
